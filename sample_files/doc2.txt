@@ -1,0 +1,11 @@
+Machine learning is a subset of artificial intelligence focused on building systems
+that learn from data. These systems improve their performance over time without
+being explicitly programmed by humans.
+
+The idea is to give machines access to data and let them learn by themselves.
+The learning process starts with observations such as examples or direct experience,
+so that the machines can look for patterns and make better decisions in the future.
+
+In supervised machine learning, the model learns from labeled training data.
+It maps inputs to outputs based on example input-output pairs. Once trained,
+the model can make predictions about new, unseen data with reasonable accuracy.

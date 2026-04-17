@@ -1,0 +1,13 @@
+Machine learning is a branch of artificial intelligence that enables computers to learn
+from data without being explicitly programmed. It focuses on developing algorithms
+that can access data and use it to learn for themselves.
+
+The process begins with observations or data, such as examples, direct experience,
+or instruction, to look for patterns in data and make better decisions in the future.
+The primary aim is to allow the computers to learn automatically without human
+intervention and adjust actions accordingly.
+
+Supervised learning is the most common type of machine learning. In supervised
+learning, the algorithm learns from labeled training data and makes predictions
+about unseen data. The algorithm is trained using examples where the correct output
+is known, and it learns to map inputs to outputs.

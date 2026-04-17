@@ -1,0 +1,15 @@
+[project]
+name = "plagiarism-checker"
+version = "1.0.0"
+description = "Document plagiarism detection using cosine similarity (Clean Architecture)"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard] (>=0.44.0,<0.45.0)",
+    "dishka (>=1.4.0)",
+    "pydantic>=2.0.0",
+    "python-multipart>=0.0.9",
+]
+
+[project.scripts]
+plagiarism-cli = "cli:main"
